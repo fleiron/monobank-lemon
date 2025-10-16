@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лимонне Полювання від Monobank — Телеграм-Канал</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/feather-icons"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+    }
+    .lemon-float {
+      animation: float 6s ease-in-out infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+      100% { transform: translateY(0px); }
+    }
+  </style>
+</head>
+<body class="bg-yellow-50">
+  <div id="vanta-bg" class="fixed inset-0 -z-10 opacity-20"></div>
+
+  <section class="min-h-screen flex flex-col justify-center items-center text-center px-4">
+    <div class="max-w-2xl">
+      <h1 class="text-4xl sm:text-5xl font-bold text-yellow-600 mb-4">Допоможемо знайти усі лимони! Ти з нами? ☕️✨
+      </h1>
+      <p class="text-lg text-gray-700 mb-6">Ми збираємо усі пасхалки, меми та локації лимонів із Monobank. Все що тобі потрібно — перейти в наш телеграм!</p>
+
+      <a href="https://t.me/monobanklemons" target="_blank" class="bg-yellow-500 hover:bg-yellow-600 text-white font-bold py-4 px-8 rounded-full shadow-xl transition-all duration-300 inline-flex items-center text-lg">
+        <i data-feather="send" class="mr-2"></i>
+        Телеграм-канал @monobanklemons
+      </a>
+    </div>
+  </section>
+
+  <footer class="text-center text-yellow-800 py-8 text-sm">
+    <p>Це неофіційний фан-канал про лимони Monobank — створено для приколу та хайпу у листопаді 2025 року.</p>
+  </footer>
+
+  <script>
+    feather.replace();
+    VANTA.NET({
+      el: "#vanta-bg",
+      mouseControls: true,
+      touchControls: true,
+      gyroControls: false,
+      minHeight: 200.00,
+      minWidth: 200.00,
+      scale: 1.00,
+      scaleMobile: 1.00,
+      color: 0xfbbf24,
+      backgroundColor: 0xfef9c3,
+      points: 10.00,
+      maxDistance: 22.00,
+      spacing: 16.00
+    });
+  </script>
+</body>
+</html>
